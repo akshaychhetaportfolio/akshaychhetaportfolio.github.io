@@ -80,9 +80,6 @@ export default function AboutHero() {
             <div className="floating-app-icon icon-1" title="Adobe Photoshop">
               <img src={assetPath("/assets/icons/photoshop.webp")} alt="Photoshop" />
             </div>
-            <div className="floating-app-icon icon-2" title="Adobe Illustrator">
-              <img src={assetPath("/assets/icons/illustrator.webp")} alt="Illustrator" />
-            </div>
             <div className="floating-app-icon icon-3" title="Adobe Premiere Pro">
               <img src={assetPath("/assets/icons/premiere.webp")} alt="Premiere Pro" />
             </div>
@@ -95,3 +92,5 @@ export default function AboutHero() {
     </section>
   );
 }
+
+

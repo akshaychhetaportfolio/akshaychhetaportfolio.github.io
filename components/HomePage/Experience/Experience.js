@@ -14,13 +14,29 @@ export default function Experience() {
             <span>purpose.</span>
           </h2>
         </Reveal>
+        <div className="experience-list">
+        <Reveal className="experience-card">
+          <div className="experience-top">
+            <span>CURRENT EXPERIENCE</span>
+            <span>01</span>
+          </div>
+          <h3>Freelance</h3>
+          <p className="role">Video Editor</p>
+          <p className="experience-period">Last 8 months · Present</p>
+          <ul>
+            <li>Editing videos, reels and promotional content.</li>
+            <li>Creating engaging visuals with thoughtful pacing and storytelling.</li>
+            <li>Working on video content for digital and social platforms.</li>
+          </ul>
+        </Reveal>
         <Reveal className="experience-card">
           <div className="experience-top">
             <span>PROFESSIONAL EXPERIENCE</span>
-            <span>01</span>
+            <span>02</span>
           </div>
           <h3>Rejoicehub LLP</h3>
           <p className="role">Graphic Designer &amp; Video Editor</p>
+          <p className="experience-period">2 years, 5 months</p>
           <ul>
             <li>Designed high-converting social media creatives.</li>
             <li>Edited promotional ads, reels and brand campaigns.</li>
@@ -30,7 +46,11 @@ export default function Experience() {
             <li>Managed multiple creative projects under deadlines.</li>
           </ul>
         </Reveal>
+        </div>
       </div>
     </section>
   );
 }
+
+
+

@@ -84,9 +84,6 @@ export default function Hero() {
         </div>
 
         {/* Right Side Floating Icons */}
-        <div className="skill-icon icon-ai float-b" title="Adobe Illustrator">
-          <img src={assetPath("/assets/icons/illustrator.webp")} alt="Adobe Illustrator" />
-        </div>
         <div className="skill-icon icon-canva float-e" title="Canva">
           <img src={assetPath("/assets/icons/canva.png")} alt="Canva" />
         </div>
@@ -97,3 +94,5 @@ export default function Hero() {
     </section>
   );
 }
+
+

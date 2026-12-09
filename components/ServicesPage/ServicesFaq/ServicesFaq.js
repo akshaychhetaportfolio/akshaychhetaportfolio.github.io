@@ -22,10 +22,6 @@ const faqs = [
     a: "Yes! For creators, brands, and agencies that require consistent monthly deliverables (15–30 videos or brand design sets), dedicated monthly retainers offer priority queue turnaround and dedicated communication channels.",
   },
   {
-    q: "Are music tracks and sound effects commercially cleared?",
-    a: "Yes. I source high-end audio and music from commercially licensed libraries, ensuring your videos can be monetized on YouTube, Meta, TikTok, and TV ads without copyright strikes.",
-  },
-  {
     q: "How do we initiate a project and discuss custom scope?",
     a: "Simply click the 'Book Project' button or visit the dedicated Contact page to submit your inquiry. I will review your requirements and respond within 24 hours with timeline and strategic scope.",
   },
@@ -84,3 +80,5 @@ export default function ServicesFaq() {
     </section>
   );
 }
+
+

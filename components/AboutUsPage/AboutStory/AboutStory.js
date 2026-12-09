@@ -29,7 +29,7 @@ export default function AboutStory() {
               something visceral and impossible to scroll past.
             </p>
             <p>
-              Today, at <strong>Rejoicehub LLP</strong>, I engineer visual identities and
+              Today, as a <strong>Freelance Video Editor</strong>, I create visual identities and
               commercial video content that help modern brands command attention in crowded digital
               feeds. Whether it&apos;s a 15-second high-energy viral reel, a conversion-focused
               product ad, or comprehensive brand guidelines, I bring obsessive precision to every frame.
@@ -55,11 +55,11 @@ export default function AboutStory() {
               </div>
               <div className="matrix-item">
                 <span className="label">Current Role</span>
-                <span className="value">Graphic Designer &amp; Video Editor</span>
+                <span className="value">Freelance Video Editor</span>
               </div>
               <div className="matrix-item">
-                <span className="label">Company</span>
-                <span className="value">Rejoicehub LLP</span>
+                <span className="label">Total Experience</span>
+                <span className="value">3+ years</span>
               </div>
               <div className="matrix-item">
                 <span className="label">Languages</span>
@@ -71,7 +71,7 @@ export default function AboutStory() {
               </div>
               <div className="matrix-item">
                 <span className="label">Collaboration</span>
-                <span className="value highlight">Remote &amp; On-Site Worldwide</span>
+                <span className="value highlight">Available for remote work</span>
               </div>
             </div>
 
@@ -89,3 +89,6 @@ export default function AboutStory() {
     </section>
   );
 }
+
+
+

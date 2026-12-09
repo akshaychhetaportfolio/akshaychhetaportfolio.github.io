@@ -19,27 +19,6 @@ const platforms = [
     icon: "💬",
   },
   {
-    name: "LinkedIn",
-    handle: "Akshay Chheta",
-    url: "https://linkedin.com",
-    badge: "Professional",
-    icon: "💼",
-  },
-  {
-    name: "Behance",
-    handle: "akshaychheta",
-    url: "https://behance.net",
-    badge: "Portfolio",
-    icon: "🎨",
-  },
-  {
-    name: "Instagram",
-    handle: "@akshay.creates",
-    url: "https://instagram.com",
-    badge: "Reels",
-    icon: "📸",
-  },
-  {
     name: "Download Resume",
     handle: "Akshay-Chheta-CV.pdf",
     url: assetPath("/assets/Akshay-Chheta-Resume.pdf"),
@@ -84,3 +63,5 @@ export default function ContactSocials() {
     </section>
   );
 }
+
+

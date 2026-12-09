@@ -36,7 +36,7 @@ export default function About() {
             </div>
             <div>
               <span>Experience</span>
-              <strong>Rejoicehub LLP</strong>
+              <strong>3+ years</strong>
             </div>
             <div>
               <span>Languages</span>
@@ -53,3 +53,6 @@ export default function About() {
     </section>
   );
 }
+
+
+

@@ -3,56 +3,40 @@ import "./AboutTimeline.scss";
 
 const milestones = [
   {
-    year: "2021",
-    phase: "FOUNDATIONS",
-    role: "Graphic Designer & Visual Explorer",
-    desc: "Began mastering Adobe Photoshop and Illustrator. Focused intensely on layout design, typography principles, digital poster creation, and vector illustrations.",
-    skills: ["Adobe Photoshop", "Adobe Illustrator", "Layout Design", "Vector Art"],
+    year: "Present · 8 months",
+    phase: "FREELANCE",
+    role: "Freelance Video Editor",
+    desc: "Editing videos, reels and promotional content for digital and social platforms, with a focus on clear storytelling and engaging visuals.",
+    skills: ["Video Editing", "Reels", "Promotional Content"],
   },
   {
-    year: "2022",
-    phase: "MOTION LEAP",
-    role: "Motion Designer & Video Editor",
-    desc: "Expanded deeply into dynamic video production with Premiere Pro and After Effects. Mastered keyframe animations, audio synchronization, speed ramping, and short-form video pacing.",
-    skills: ["Premiere Pro", "After Effects", "Kinetic Typography", "Audio Sync"],
-  },
-  {
-    year: "2023 — Present",
-    phase: "COMMERCIAL PRODUCTION",
-    role: "Graphic Designer & Video Editor at Rejoicehub LLP",
-    desc: "Spearheading high-impact social media creatives, conversion-focused promotional ads, reels, and digital marketing materials. Managing projects end-to-end under tight deadlines.",
-    skills: ["Commercial Ads", "Viral Reels", "Brand Guidelines", "Rejoicehub LLP"],
-  },
-  {
-    year: "Beyond",
-    phase: "FUTURE HORIZONS",
-    role: "Next-Gen Creative Direction & 3D",
-    desc: "Expanding into advanced AI-augmented workflows, 3D motion design integration, and cinematic brand storytelling for global brands.",
-    skills: ["AI Pipelines", "3D Motion", "Cinematic Grading", "Creative Direction"],
+    year: "2 years, 5 months",
+    phase: "REJOICEHUB LLP",
+    role: "Graphic Designer & Video Editor",
+    desc: "Created social media designs, promotional ads, reels, motion graphics and branding materials as part of the creative team.",
+    skills: ["Graphic Design", "Video Editing", "Motion Graphics", "Branding"],
   },
 ];
-
 export default function AboutTimeline() {
   return (
     <section className="about-timeline-section section projects">
-      <div className="section-label">03 / MILESTONES</div>
+      <div className="section-label">03 / EXPERIENCE</div>
 
       <div className="timeline-layout">
         <Reveal className="timeline-header">
-          <p className="eyebrow">CAREER &amp; CRAFT EVOLUTION</p>
+          <p className="eyebrow">WORK EXPERIENCE</p>
           <h2>
-            The journey of
+            Experience that
             <br />
-            <span>continuous evolution.</span>
+            <span>brings ideas to life.</span>
           </h2>
           <p className="timeline-subtext">
-            From humble beginnings experimenting with pixels to directing commercial motion campaigns.
-            Every milestone represents hundreds of hours behind the monitor sharpening the craft.
+            Over 3 years of experience across graphic design and video editing, including agency work and current freelance projects.
           </p>
         </Reveal>
 
         <div className="timeline-flow">
-          {milestones.map((item, index) => (
+          {milestones.map((item) => (
             <Reveal key={item.year} className="timeline-node">
               <div className="timeline-marker">
                 <span className="marker-dot"></span>
@@ -80,3 +64,6 @@ export default function AboutTimeline() {
     </section>
   );
 }
+
+
+

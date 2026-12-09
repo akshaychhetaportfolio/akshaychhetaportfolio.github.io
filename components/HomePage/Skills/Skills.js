@@ -34,7 +34,6 @@ const skillCards = [
     desc: "Building clean, brand-ready visuals for ads and social creatives.",
     tools: [
       { icon: assetPath("/assets/icons/photoshop.webp"), name: "Photoshop" },
-      { icon: assetPath("/assets/icons/illustrator.webp"), name: "Illustrator" },
       { icon: assetPath("/assets/icons/canva.png"), name: "Canva" },
     ],
   },
@@ -105,3 +104,5 @@ export default function Skills() {
     </section>
   );
 }
+
+

@@ -24,7 +24,7 @@ const faqs = [
     num: "04",
     question: "Do you work with international & remote clients?",
     answer:
-      "Yes, regularly! I collaborate with brands, creators, and agencies across the US, UK, Canada, UAE, and India seamlessly using cloud review links, WhatsApp, and asynchronous communication.",
+      "Yes. I am available for remote work with clients and agencies. We can coordinate project details and feedback online.",
   },
 ];
 
@@ -56,3 +56,5 @@ export default function ContactFaq() {
     </section>
   );
 }
+
+

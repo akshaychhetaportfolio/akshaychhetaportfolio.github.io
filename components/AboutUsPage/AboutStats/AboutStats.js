@@ -9,22 +9,22 @@ const stats = [
     desc: "Crafting impactful social media content, brand kits, motion graphics, and ads.",
   },
   {
-    value: "100+",
+    value: "5+",
     unit: "Delivered",
     title: "Projects Completed",
     desc: "Reels, brand campaigns, promotional videos, and graphic design assets.",
   },
   {
-    value: "5M+",
-    unit: "Views",
-    title: "Audience Reach",
-    desc: "Combined digital reach across client reels, viral shorts, and video ad campaigns.",
+    value: "Remote",
+    unit: "Available",
+    title: "Remote Collaboration",
+    desc: "Available to collaborate remotely with clients and agencies.",
   },
   {
-    value: "100%",
-    unit: "Commitment",
-    title: "On-Time Delivery",
-    desc: "Relentless focus on deadlines, polished quality, and client satisfaction.",
+    value: "98%",
+    unit: "Satisfaction",
+    title: "Client Satisfaction",
+    desc: "Focused on clear communication, quality, and client satisfaction.",
   },
 ];
 
@@ -47,3 +47,7 @@ export default function AboutStats() {
     </section>
   );
 }
+
+
+
+

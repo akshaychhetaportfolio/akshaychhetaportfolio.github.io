@@ -73,6 +73,17 @@ const projectSections = [
       { href: assetPath("/assets/projects/resume.mp4"), local: true, alt: "Resume — Social Media Creative", num: "08" },
       { href: assetPath("/assets/projects/ai-tool.mp4"), local: true, alt: "AI Tool — Social Media Creative", num: "09" },
       { href: assetPath("/assets/projects/presentation.mp4"), local: true, alt: "Presentation — Social Media Creative", num: "10" },
+      { href: assetPath("/assets/projects/social-reels/reel-01.mp4"), local: true, alt: "Artoholix Art Studio — Reel 4", num: "11" },
+      { href: assetPath("/assets/projects/social-reels/reel-02.mp4"), local: true, alt: "Artoholix Art Studio — Reel 1", num: "12" },
+      { href: assetPath("/assets/projects/social-reels/reel-03.mp4"), local: true, alt: "Dr. Shreya Physio — Reel", num: "13" },
+      { href: assetPath("/assets/projects/social-reels/reel-04.mp4"), local: true, alt: "Firstcry — Reel 13", num: "14" },
+      { href: assetPath("/assets/projects/social-reels/reel-05.mp4"), local: true, alt: "Firstcry — Reel 14", num: "15" },
+      { href: assetPath("/assets/projects/social-reels/reel-06.mp4"), local: true, alt: "Aksharam Dental — Reel 1", num: "16" },
+      { href: assetPath("/assets/projects/social-reels/reel-07.mp4"), local: true, alt: "Apex Orthopedic — Reel 2", num: "17" },
+      { href: assetPath("/assets/projects/social-reels/reel-08.mp4"), local: true, alt: "Apex Orthopedic — Reel 3", num: "18" },
+      { href: assetPath("/assets/projects/social-reels/reel-09.mp4"), local: true, alt: "Apex Orthopedic — Reel 4", num: "19" },
+      { href: assetPath("/assets/projects/social-reels/reel-10.mp4"), local: true, alt: "Curetherapist — Reel 4", num: "20" },
+      { href: assetPath("/assets/projects/social-reels/reel-11.mp4"), local: true, alt: "Curetherapist — Reel 11", num: "21" },
     ],
   },
 ];
@@ -173,3 +184,5 @@ export default function Projects() {
     </section>
   );
 }
+
+

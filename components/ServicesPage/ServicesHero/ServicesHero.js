@@ -35,13 +35,13 @@ export default function ServicesHero() {
       {/* Metric Highlights Bar */}
       <Reveal className="services-stats-bar">
         <div className="stat-item">
-          <span className="stat-number">100M+</span>
-          <span className="stat-label">Organic Views Driven</span>
+          <span className="stat-number">3+</span>
+          <span className="stat-label">Years of Experience</span>
         </div>
         <div className="stat-divider" />
         <div className="stat-item">
-          <span className="stat-number">200+</span>
-          <span className="stat-label">Videos &amp; Creatives Delivered</span>
+          <span className="stat-number">5+</span>
+          <span className="stat-label">Projects Completed</span>
         </div>
         <div className="stat-divider" />
         <div className="stat-item">
@@ -50,10 +50,13 @@ export default function ServicesHero() {
         </div>
         <div className="stat-divider" />
         <div className="stat-item">
-          <span className="stat-number">100%</span>
+          <span className="stat-number">98%</span>
           <span className="stat-label">Client Satisfaction Rate</span>
         </div>
       </Reveal>
     </section>
   );
 }
+
+
+

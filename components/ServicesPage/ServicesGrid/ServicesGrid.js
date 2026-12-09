@@ -76,7 +76,7 @@ const detailedServices = [
       "Marketing Banners, Posters & Promotional Assets",
       "Exported in WebP, PNG & Vector Formats",
     ],
-    tools: ["Photoshop", "Illustrator", "Canva Pro"],
+    tools: ["Photoshop", "Canva Pro"],
     idealFor: "Businesses, D2C Brands, Agencies & Digital Marketers",
     turnaround: "2–4 Days",
   },
@@ -98,7 +98,7 @@ const detailedServices = [
       "Seamless Transition Packages & Overlays",
       "Transparent Alpha Channel Exports (ProRes 4444)",
     ],
-    tools: ["After Effects", "Illustrator"],
+    tools: ["After Effects"],
     idealFor: "Tech Companies, SaaS Products, Commercials & YouTube Channels",
     turnaround: "3–5 Days",
   },
@@ -236,3 +236,5 @@ export default function ServicesGrid() {
     </section>
   );
 }
+
+

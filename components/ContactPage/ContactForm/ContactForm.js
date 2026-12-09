@@ -70,7 +70,7 @@ export default function ContactForm() {
           <div className="form-header">
             <h2 className="form-title">Send a Project Inquiry</h2>
             <p className="form-subtitle">
-              Fill in the details below and I&apos;ll get back to you with ideas, scope &amp; timeline.
+              Fill in your details to prepare an email. Your email app will open so you can review and send it.
             </p>
           </div>
 
@@ -146,11 +146,11 @@ export default function ContactForm() {
               type="submit"
               className="submit-inquiry-btn"
             >
-              <span>Send Project Inquiry ↗</span>
+              <span>Open Email Draft ↗</span>
             </button>
 
             {submitted && (
-              <div className="form-success-banner">
+              <div className="form-success-banner" role="status">
                 <span>✓</span> Send the prepared draft from your email app to complete your inquiry. If it did not open, check your default email app settings. Your details are kept here so you can try again.
               </div>
             )}
@@ -212,7 +212,7 @@ export default function ContactForm() {
               <span className="clock-text">{currentTime || "Loading local time..."}</span>
             </div>
             <p className="direct-desc">
-              Working with clients across US, UK, UAE &amp; India seamlessly via remote collaboration.
+              Available for remote work with clients and agencies.
             </p>
           </div>
 
@@ -234,3 +234,5 @@ export default function ContactForm() {
     </section>
   );
 }
+
+
