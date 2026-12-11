@@ -1,5 +1,6 @@
 .hero {
   position: relative;
+  margin-top: 20px;
   display: block;
   min-height: 690px;
   padding-top: 76px;
@@ -58,4 +59,122 @@
 }
 
 
+/* The reference reveals each outlined letter, fills it, then builds the hero. */
+.hero-word { background: none; -webkit-text-fill-color: transparent; white-space: nowrap; }
+.hero-letter {
+  position: relative;
+  display: inline-block;
+  -webkit-text-stroke: 1.5px #eaff8b;
+  filter: drop-shadow(0 0 5px rgba(204, 255, 31, .75));
+  animation: hero-letter-outline .42s calc(var(--letter-index) * .22s) linear both;
+}
+.hero-letter::after {
+  content: attr(data-letter);
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #d8ff00 5%, #a8ef00 45%, #132000 95%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0;
+  animation: hero-letter-fill .3s calc(var(--letter-index) * .22s + .24s) ease-out both;
+}
+.hero-letter::before {
+  content: attr(data-letter);
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 2px #fff;
+  filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 10px #d7ff42);
+  animation: hero-outline-spark .42s calc(var(--letter-index) * .22s) linear both;
+}
+.hero-topline { animation: hero-fade .55s 1.5s both; }
+.hero-person img { animation: hero-person-rise .9s 2s cubic-bezier(.2,.7,.2,1) both; }
+.hero-intro p { animation: hero-fade .35s 3.25s both; }
+.hero-intro h1 { animation: hero-text-write .8s 3.45s steps(14, end) both; }
+.hero-summary { animation: hero-panel-in .55s 4.1s ease-out both; }
+.hero-summary h2, .hero-summary p, .hero-actions { animation: hero-fade .5s 4.65s both; }
+.hero-experience { animation: hero-panel-in .5s 5.5s ease-out both; }
+.hero-specialties li { animation: hero-text-write .45s ease-out both; }
+.hero-specialties li:nth-child(1) { animation-delay: 6.5s; }
+.hero-specialties li:nth-child(2) { animation-delay: 6.65s; }
+.hero-specialties li:nth-child(3) { animation-delay: 6.8s; }
+.hero-specialties li:nth-child(4) { animation-delay: 6.95s; }
+.hero-specialties li:nth-child(5) { animation-delay: 7.1s; }
+@keyframes hero-letter-outline {
+  0% { opacity: 0; clip-path: inset(0 0 100% 0); }
+  15% { opacity: 1; }
+  100% { opacity: 1; clip-path: inset(-15% -15% -15% -15%); }
+}
+@keyframes hero-outline-spark {
+  0% { opacity: 0; clip-path: inset(0 0 90% 0); }
+  20% { opacity: 1; }
+  80% { opacity: .9; }
+  100% { opacity: 0; clip-path: inset(80% 0 0 0); }
+}
+@keyframes hero-letter-fill { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hero-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hero-person-rise {
+  from { opacity: 0; translate: 0 65%; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes hero-text-write {
+  from { opacity: 0; clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; clip-path: inset(-20% -5% -20% 0); }
+}
+@keyframes hero-panel-in {
+  from { opacity: 0; clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; clip-path: inset(-10% -10% -10% -10%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-letter, .hero-letter::before, .hero-letter::after, .hero-topline, .hero-person img, .hero-intro p, .hero-intro h1, .hero-summary, .hero-summary h2, .hero-summary p, .hero-actions, .hero-experience, .hero-specialties li { animation: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-letter::before { display: none; } }
+
+/* Trace the actual glyph stroke before its green fill appears. */
+.hero-letter { -webkit-text-stroke: 0; filter: none; animation: none; }
+.hero-letter::before { display: none; }
+.hero-letter::after { animation: hero-letter-fill .2s calc(var(--letter-index) * .24s + .3s) ease-out both; }
+.hero-letter-trace { position: absolute; inset: 0; width: 100%; height: 120%; overflow: visible; pointer-events: none; }
+.hero-letter-trace text {
+  font: inherit;
+  fill: none;
+  stroke: #f6ffd2;
+  stroke-width: 1.4px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 900;
+  stroke-dashoffset: 900;
+  filter: drop-shadow(0 0 3px #e8ff8a) drop-shadow(0 0 7px #c9ff00);
+  animation: hero-trace .46s calc(var(--letter-index) * .24s) linear both;
+}
+@keyframes hero-trace {
+  0% { stroke-dashoffset: 900; opacity: 1; }
+  70% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-letter-trace { display: none; } }
+/* A white highlight travels across the completed lettering. */
+.hero-letter::before {
+  display: block;
+  z-index: 2;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.35) 43%, #fff 50%, rgba(255,255,255,.35) 57%, transparent 70%);
+  background-size: 250% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 0;
+  filter: drop-shadow(0 0 4px rgba(255,255,255,.9));
+  opacity: 0;
+  animation: hero-white-sweep .65s calc(2.45s + var(--letter-index) * .10s) ease-out both;
+}
+.hero-letter-trace text { stroke-width: 2.4px; filter: drop-shadow(0 0 4px #f1ffb0) drop-shadow(0 0 9px #c9ff00); }
+@keyframes hero-white-sweep {
+  0% { opacity: 0; background-position: 100% 0; }
+  25% { opacity: 1; }
+  75% { opacity: 1; }
+  100% { opacity: 0; background-position: 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-letter::before { display: none; animation: none; } }
 

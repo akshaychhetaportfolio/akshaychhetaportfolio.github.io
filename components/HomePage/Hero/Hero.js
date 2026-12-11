@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section id="home" className="hero section">
       <div className="hero-topline">Graphic Designer <span>&amp;</span> Video Editor</div>
-      <div className="hero-word" aria-hidden="true">PORTFOLIO</div>
+      <div className="hero-word" aria-hidden="true">{"PORTFOLIO".split("").map((letter, index) => <span className="hero-letter" data-letter={letter} style={{ "--letter-index": index }} key={index}>{letter}<svg className="hero-letter-trace" aria-hidden="true"><text x="0" y=".79em">{letter}</text></svg></span>)}</div>
       <div className="hero-person">
         <img src={assetPath("/assets/projects/hero-laptop-character.webp")} alt="Creative character holding a laptop" width="765" height="1360" />
       </div>
