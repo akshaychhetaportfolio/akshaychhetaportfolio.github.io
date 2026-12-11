@@ -1,96 +1,32 @@
-"use client";
-
-import { useEffect, useState } from "react";
 import { assetPath } from "@/lib/assetPath";
-import Reveal from "@/common/Reveal/Reveal";
 import "./Hero.scss";
 
+const specialties = ["Graphic Design", "Video Editing", "Motion Graphics", "Social Media Reels", "Brand Visuals"];
+
 export default function Hero() {
-  const headline = "Visuals that move.Designs that connect.";
-  const [typed, setTyped] = useState(0);
-  useEffect(() => {
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let timer;
-    let count = 0;
-    const tick = () => {
-      if (motion.matches) return;
-      count = count < headline.length ? count + 1 : 0;
-      setTyped(count);
-      timer = setTimeout(tick, count === headline.length ? 4500 : 85);
-    };
-    const restart = () => {
-      clearTimeout(timer);
-      count = 0;
-      setTyped(motion.matches ? headline.length : 0);
-      if (!motion.matches) timer = setTimeout(tick, 450);
-    };
-    restart();
-    motion.addEventListener("change", restart);
-    return () => { clearTimeout(timer); motion.removeEventListener("change", restart); };
-  }, [headline]);
-  let letter = 0;
-  const typeText = (text) => [...text].map((char) => {
-    const index = letter++;
-    return <span key={index} className={`typed-letter${index < typed ? " visible" : ""}${index === typed - 1 && typed < headline.length ? " typing-caret" : ""}`}>{char}</span>;
-  });
   return (
     <section id="home" className="hero section">
-      <Reveal className="hero-copy">
-        <p className="eyebrow">GRAPHIC DESIGNER &amp; VIDEO EDITOR</p>
-        <h1 aria-label="Visuals that move. Designs that connect.">
-          <span className="typing-white" aria-hidden="true">{typeText("Visuals that ")}</span><span aria-hidden="true">{typeText("move.")}</span>
-          <br />
-          <span className="typing-white" aria-hidden="true">{typeText("Designs that ")}</span><span aria-hidden="true">{typeText("connect.")}</span>
-        </h1>
-        <p className="hero-text">
-          I create high-impact social media creatives, promotional videos, reels,
-          branding visuals and motion graphics that help brands stand out.
-        </p>
+      <div className="hero-topline">Graphic Designer <span>&amp;</span> Video Editor</div>
+      <div className="hero-word" aria-hidden="true">PORTFOLIO</div>
+      <div className="hero-person">
+        <img src={assetPath("/assets/projects/hero-laptop-character.webp")} alt="Creative character holding a laptop" width="765" height="1360" />
+      </div>
+      <div className="hero-intro">
+        <p>Hi, I am</p>
+        <h1>Akshay Chheta</h1>
+      </div>
+      <div className="hero-experience"><strong>3+</strong><span>years</span><span className="hero-experience-label">Experience</span></div>
+      <div className="hero-summary">
+        <h2>Professional Summary</h2>
+        <p>Graphic Designer &amp; Video Editor creating social media creatives, reels, promotional videos, brand visuals and motion graphics. Available for freelance and remote projects.</p>
         <div className="hero-actions">
-          <a href="#projects" className="btn btn-primary">
-            View My Work <span>↗</span>
-          </a>
-          <a
-            href={assetPath("/assets/Akshay-Chheta-Resume.pdf")}
-            className="btn btn-ghost"
-            target="_blank"
-          >
-            View Resume
-          </a>
+          <a href="#projects" className="btn btn-primary">View My Work <span>↗</span></a>
+          <a href={assetPath("/assets/Akshay-Chheta-Resume.pdf")} className="btn btn-ghost" target="_blank" rel="noopener noreferrer">View Resume</a>
         </div>
-      </Reveal>
-
-      <Reveal className="hero-visual">
-        <div className="lime-orb"></div>
-        <div className="visual-ring"></div>
-        <div className="hero-character">
-        <img
-          src={assetPath("/assets/projects/hero-laptop-character.webp")}
-          alt="Friendly cartoon creative holding a silver MacBook"
-          width={765}
-          height={1360}
-          className="character-base"
-        />
-        </div>
-        {/* Left Side Floating Icons */}
-        <div className="skill-icon icon-ps float-a" title="Adobe Photoshop">
-          <img src={assetPath("/assets/icons/photoshop.webp")} alt="Adobe Photoshop" />
-        </div>
-        <div className="skill-icon icon-higgsfield float-f" title="Higgsfield AI">
-          <img src={assetPath("/assets/icons/higgsfield.png")} alt="Higgsfield AI" />
-        </div>
-        <div className="skill-icon icon-ae float-c" title="Adobe After Effects">
-          <img src={assetPath("/assets/icons/aftereffects.webp")} alt="Adobe After Effects" />
-        </div>
-
-        {/* Right Side Floating Icons */}
-        <div className="skill-icon icon-canva float-e" title="Canva">
-          <img src={assetPath("/assets/icons/canva.png")} alt="Canva" />
-        </div>
-        <div className="skill-icon icon-pr float-d" title="Adobe Premiere Pro">
-          <img src={assetPath("/assets/icons/premiere.webp")} alt="Adobe Premiere Pro" />
-        </div>
-      </Reveal>
+      </div>
+      <ul className="hero-specialties" aria-label="Creative specialties">
+        {specialties.map((specialty) => <li key={specialty}><span aria-hidden="true">✦</span>{specialty}</li>)}
+      </ul>
     </section>
   );
 }

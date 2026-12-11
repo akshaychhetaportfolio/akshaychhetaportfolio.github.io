@@ -7,6 +7,7 @@ import { useState } from "react";
 import Reveal from "@/common/Reveal/Reveal";
 import VideoModal from "@/common/VideoModal/VideoModal";
 import DesignGallery from "@/components/HomePage/DesignGallery/DesignGallery";
+import VideoCarousel from "./VideoCarousel";
 import "./Projects.scss";
 
 function getYouTubeId(url) {
@@ -123,35 +124,14 @@ export default function Projects() {
               </div>
               <p className="project-meta-sub">{project.subtitle}</p>
             </div>
-            <div className={project.galleryClassName}>
-              {project.videos.map((video, index) => (
-                <Reveal
-                  tag="a"
-                  key={video.num}
-                  className="ai-video-card video-slide-left"
-                  style={{ "--video-delay": `${(index % 4) * 90}ms` }}
-                  href={video.href}
-                  aria-label={`Watch ${video.alt}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    if (video.local) setActiveLocalVideo(video);
-                    else handleVideoClick(video.href);
-                  }}
-                >
-                  <div className="video-thumb">
-                    {video.local ? (
-                      <video src={`${video.href}#t=0.1`} muted playsInline preload="metadata" aria-label={video.alt} />
-                    ) : (
-                      <img src={video.thumb} alt={video.alt} loading="lazy" />
-                    )}
-                    <span className="thumb-play">▶</span>
-                    <span className="thumb-number">{video.num}</span>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
+            <VideoCarousel
+              videos={project.videos}
+              title={project.title}
+              onPlay={(video) => {
+                if (video.local) setActiveLocalVideo(video);
+                else handleVideoClick(video.href);
+              }}
+            />
           </article>
         ))}
       </div>
@@ -184,5 +164,6 @@ export default function Projects() {
     </section>
   );
 }
+
 
 
